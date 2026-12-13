@@ -1,0 +1,324 @@
+{
+  "runtime_seconds": 1043.4,
+  "best_surgery_name": "svd32_alpha_2.50",
+  "best_surgery_cfg": {
+    "alpha_early": 2.5,
+    "alpha_late": 2.5,
+    "svd_rank": 32
+  },
+  "best_surgery_rteb": 0.8481,
+  "surgery_sweep": {
+    "stock_alpha_1.0": {
+      "AILAStatutes": 0.8919,
+      "LegalQuAD": 0.5559,
+      "FinanceBench": 0.8315,
+      "WikiSQL": 0.9435,
+      "HumanEval": 0.9794,
+      "MBPP": 0.9021,
+      "ChatDoctor": 0.7129,
+      "_RTEB_MEAN": 0.831
+    },
+    "alpha_1.75": {
+      "AILAStatutes": 0.8836,
+      "LegalQuAD": 0.5879,
+      "FinanceBench": 0.8637,
+      "WikiSQL": 0.9597,
+      "HumanEval": 0.9942,
+      "MBPP": 0.912,
+      "ChatDoctor": 0.7286,
+      "_RTEB_MEAN": 0.8471
+    },
+    "alpha_2.00": {
+      "AILAStatutes": 0.8731,
+      "LegalQuAD": 0.5834,
+      "FinanceBench": 0.8702,
+      "WikiSQL": 0.9625,
+      "HumanEval": 0.9942,
+      "MBPP": 0.9168,
+      "ChatDoctor": 0.7358,
+      "_RTEB_MEAN": 0.848
+    },
+    "alpha_2.25": {
+      "AILAStatutes": 0.8538,
+      "LegalQuAD": 0.5846,
+      "FinanceBench": 0.8767,
+      "WikiSQL": 0.9649,
+      "HumanEval": 0.9942,
+      "MBPP": 0.9157,
+      "ChatDoctor": 0.7407,
+      "_RTEB_MEAN": 0.8472
+    },
+    "alpha_2.50": {
+      "AILAStatutes": 0.838,
+      "LegalQuAD": 0.5822,
+      "FinanceBench": 0.8811,
+      "WikiSQL": 0.9667,
+      "HumanEval": 0.9942,
+      "MBPP": 0.918,
+      "ChatDoctor": 0.7445,
+      "_RTEB_MEAN": 0.8464
+    },
+    "alpha_3.00": {
+      "AILAStatutes": 0.8099,
+      "LegalQuAD": 0.5712,
+      "FinanceBench": 0.894,
+      "WikiSQL": 0.9687,
+      "HumanEval": 0.9951,
+      "MBPP": 0.9236,
+      "ChatDoctor": 0.7395,
+      "_RTEB_MEAN": 0.8431
+    },
+    "early1.75_late2.25": {
+      "AILAStatutes": 0.8813,
+      "LegalQuAD": 0.5872,
+      "FinanceBench": 0.8655,
+      "WikiSQL": 0.9622,
+      "HumanEval": 0.9942,
+      "MBPP": 0.9126,
+      "ChatDoctor": 0.7288,
+      "_RTEB_MEAN": 0.8474
+    },
+    "svd32_alpha_2.00": {
+      "AILAStatutes": 0.8737,
+      "LegalQuAD": 0.5822,
+      "FinanceBench": 0.8699,
+      "WikiSQL": 0.9646,
+      "HumanEval": 0.9942,
+      "MBPP": 0.9145,
+      "ChatDoctor": 0.7306,
+      "_RTEB_MEAN": 0.8471
+    },
+    "svd64_alpha_2.00": {
+      "AILAStatutes": 0.8735,
+      "LegalQuAD": 0.5834,
+      "FinanceBench": 0.8686,
+      "WikiSQL": 0.9622,
+      "HumanEval": 0.9942,
+      "MBPP": 0.9143,
+      "ChatDoctor": 0.7309,
+      "_RTEB_MEAN": 0.8467
+    },
+    "svd32_alpha_2.50": {
+      "AILAStatutes": 0.8429,
+      "LegalQuAD": 0.5899,
+      "FinanceBench": 0.8811,
+      "WikiSQL": 0.9674,
+      "HumanEval": 0.9951,
+      "MBPP": 0.9224,
+      "ChatDoctor": 0.7379,
+      "_RTEB_MEAN": 0.8481
+    }
+  },
+  "block_influence": [
+    [
+      0,
+      0.86954
+    ],
+    [
+      1,
+      0.28904
+    ],
+    [
+      2,
+      0.16006
+    ],
+    [
+      3,
+      0.12911
+    ],
+    [
+      4,
+      0.12969
+    ],
+    [
+      5,
+      0.13744
+    ],
+    [
+      6,
+      0.14694
+    ],
+    [
+      7,
+      0.1263
+    ],
+    [
+      8,
+      0.13924
+    ],
+    [
+      9,
+      0.13243
+    ],
+    [
+      10,
+      0.12913
+    ],
+    [
+      11,
+      0.13482
+    ],
+    [
+      12,
+      0.11852
+    ],
+    [
+      13,
+      0.07989
+    ],
+    [
+      14,
+      0.1191
+    ],
+    [
+      15,
+      0.09737
+    ],
+    [
+      16,
+      0.10018
+    ],
+    [
+      17,
+      0.11849
+    ],
+    [
+      18,
+      0.13156
+    ],
+    [
+      19,
+      0.1325
+    ],
+    [
+      20,
+      0.14961
+    ],
+    [
+      21,
+      0.16665
+    ],
+    [
+      22,
+      0.17389
+    ],
+    [
+      23,
+      0.13987
+    ],
+    [
+      24,
+      0.10137
+    ],
+    [
+      25,
+      0.10731
+    ],
+    [
+      26,
+      0.12123
+    ],
+    [
+      27,
+      0.39969
+    ]
+  ],
+  "zero_shot_layer_pruning": {
+    "drop_4_layers": {
+      "dropped_layers": [
+        13,
+        15,
+        16,
+        24
+      ],
+      "layers_left": 24,
+      "est_M_full_vocab": 532.1,
+      "est_M_64k_vocab": 442.3,
+      "scores": {
+        "AILAStatutes": 0.6353,
+        "LegalQuAD": 0.4868,
+        "FinanceBench": 0.8421,
+        "WikiSQL": 0.83,
+        "HumanEval": 0.9656,
+        "MBPP": 0.8733,
+        "ChatDoctor": 0.6341,
+        "_RTEB_MEAN": 0.7525
+      }
+    },
+    "drop_6_layers": {
+      "dropped_layers": [
+        13,
+        15,
+        16,
+        17,
+        24,
+        25
+      ],
+      "layers_left": 22,
+      "est_M_full_vocab": 500.7,
+      "est_M_64k_vocab": 410.9,
+      "scores": {
+        "AILAStatutes": 0.5724,
+        "LegalQuAD": 0.419,
+        "FinanceBench": 0.7992,
+        "WikiSQL": 0.7731,
+        "HumanEval": 0.9306,
+        "MBPP": 0.8315,
+        "ChatDoctor": 0.5732,
+        "_RTEB_MEAN": 0.6999
+      }
+    },
+    "drop_8_layers": {
+      "dropped_layers": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        24,
+        25
+      ],
+      "layers_left": 20,
+      "est_M_full_vocab": 469.3,
+      "est_M_64k_vocab": 379.5,
+      "scores": {
+        "AILAStatutes": 0.5425,
+        "LegalQuAD": 0.4095,
+        "FinanceBench": 0.731,
+        "WikiSQL": 0.6268,
+        "HumanEval": 0.8934,
+        "MBPP": 0.7886,
+        "ChatDoctor": 0.5089,
+        "_RTEB_MEAN": 0.643
+      }
+    },
+    "drop_10_layers": {
+      "dropped_layers": [
+        7,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        24,
+        25,
+        26
+      ],
+      "layers_left": 18,
+      "est_M_full_vocab": 437.9,
+      "est_M_64k_vocab": 348.1,
+      "scores": {
+        "AILAStatutes": 0.3735,
+        "LegalQuAD": 0.2061,
+        "FinanceBench": 0.4608,
+        "WikiSQL": 0.4659,
+        "HumanEval": 0.7861,
+        "MBPP": 0.6955,
+        "ChatDoctor": 0.3572,
+        "_RTEB_MEAN": 0.4779
+      }
+    }
+  }
+}

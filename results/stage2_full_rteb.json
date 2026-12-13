@@ -1,0 +1,66 @@
+{
+  "runtime_seconds": 1852.9,
+  "best_surgery_name": "svd32_alpha_2.50",
+  "best_surgery_cfg": {
+    "alpha_early": 2.5,
+    "alpha_late": 2.5,
+    "svd_rank": 32
+  },
+  "n_rteb_datasets": 15,
+  "summary": {
+    "octen_0.6b_stock": {
+      "rteb_15_mean": 0.7202,
+      "by_domain": {
+        "Legal": 0.6452,
+        "Finance": 0.723,
+        "Code": 0.8086,
+        "Healthcare": 0.6009
+      }
+    },
+    "octen_0.6b_surgery": {
+      "rteb_15_mean": 0.753,
+      "by_domain": {
+        "Legal": 0.6762,
+        "Finance": 0.7706,
+        "Code": 0.8451,
+        "Healthcare": 0.604
+      }
+    }
+  },
+  "per_dataset_scores": {
+    "octen_0.6b_stock": {
+      "AILAStatutes": 0.8919,
+      "AILACasedocs": 0.4226,
+      "LegalSummarization": 0.7187,
+      "LegalQuAD": 0.5474,
+      "FinanceBench": 0.8315,
+      "HC3Finance": 0.6108,
+      "FinQA": 0.7268,
+      "Apps": 0.9207,
+      "DS1000": 0.6501,
+      "HumanEval": 0.9804,
+      "MBPP": 0.9069,
+      "WikiSQL": 0.9449,
+      "FreshStack": 0.4488,
+      "ChatDoctor": 0.6353,
+      "CUREv1-Neuro": 0.5665
+    },
+    "octen_0.6b_surgery": {
+      "AILAStatutes": 0.8429,
+      "AILACasedocs": 0.4925,
+      "LegalSummarization": 0.7935,
+      "LegalQuAD": 0.5761,
+      "FinanceBench": 0.8811,
+      "HC3Finance": 0.6474,
+      "FinQA": 0.7834,
+      "Apps": 0.9568,
+      "DS1000": 0.6679,
+      "HumanEval": 0.9953,
+      "MBPP": 0.9259,
+      "WikiSQL": 0.9736,
+      "FreshStack": 0.5511,
+      "ChatDoctor": 0.6517,
+      "CUREv1-Neuro": 0.5564
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "n_layers": 36,
+  "configs": {
+    "stock_4b_alpha1.0": {
+      "full": {
+        "AILAStatutes": 0.8195,
+        "LegalQuAD": 0.546,
+        "FinanceBench": 0.8532,
+        "FinQA": 0.7269,
+        "WikiSQL": 0.8849,
+        "HumanEval": 0.9935,
+        "MBPP": 0.916,
+        "ChatDoctor": 0.807,
+        "_RTEB_MEAN": 0.8184
+      },
+      "nibble4b_256d": {
+        "AILAStatutes": 0.7716,
+        "LegalQuAD": 0.4438,
+        "FinanceBench": 0.8199,
+        "FinQA": 0.6839,
+        "WikiSQL": 0.8489,
+        "HumanEval": 0.9768,
+        "MBPP": 0.9079,
+        "ChatDoctor": 0.7867,
+        "_RTEB_MEAN": 0.7799
+      }
+    },
+    "svd32_alpha1.8": {
+      "full": {
+        "AILAStatutes": 0.7885,
+        "LegalQuAD": 0.5482,
+        "FinanceBench": 0.8705,
+        "FinQA": 0.77,
+        "WikiSQL": 0.871,
+        "HumanEval": 0.9962,
+        "MBPP": 0.9173,
+        "ChatDoctor": 0.804,
+        "_RTEB_MEAN": 0.8207
+      },
+      "nibble4b_256d": {
+        "AILAStatutes": 0.7791,
+        "LegalQuAD": 0.4709,
+        "FinanceBench": 0.8085,
+        "FinQA": 0.7419,
+        "WikiSQL": 0.8327,
+        "HumanEval": 0.9868,
+        "MBPP": 0.9128,
+        "ChatDoctor": 0.7818,
+        "_RTEB_MEAN": 0.7893
+      }
+    },
+    "svd32_alpha2.5": {
+      "full": {
+        "AILAStatutes": 0.7668,
+        "LegalQuAD": 0.5461,
+        "FinanceBench": 0.8616,
+        "FinQA": 0.7724,
+        "WikiSQL": 0.8458,
+        "HumanEval": 0.9967,
+        "MBPP": 0.9206,
+        "ChatDoctor": 0.7931,
+        "_RTEB_MEAN": 0.8129
+      },
+      "nibble4b_256d": {
+        "AILAStatutes": 0.7331,
+        "LegalQuAD": 0.4592,
+        "FinanceBench": 0.7951,
+        "FinQA": 0.7234,
+        "WikiSQL": 0.8187,
+        "HumanEval": 0.99,
+        "MBPP": 0.905,
+        "ChatDoctor": 0.7538,
+        "_RTEB_MEAN": 0.7723
+      }
+    },
+    "svd32_adaptive_topheavy": {
+      "full": {
+        "AILAStatutes": 0.8,
+        "LegalQuAD": 0.5517,
+        "FinanceBench": 0.851,
+        "FinQA": 0.7708,
+        "WikiSQL": 0.8618,
+        "HumanEval": 0.9935,
+        "MBPP": 0.9177,
+        "ChatDoctor": 0.8019,
+        "_RTEB_MEAN": 0.8185
+      },
+      "nibble4b_256d": {
+        "AILAStatutes": 0.7804,
+        "LegalQuAD": 0.4569,
+        "FinanceBench": 0.8049,
+        "FinQA": 0.703,
+        "WikiSQL": 0.8198,
+        "HumanEval": 0.9817,
+        "MBPP": 0.9136,
+        "ChatDoctor": 0.767,
+        "_RTEB_MEAN": 0.7784
+      }
+    }
+  },
+  "best_with_clause_maxsim": {
+    "config": "svd32_alpha1.8",
+    "eval": {
+      "full": {
+        "AILAStatutes": 0.7885,
+        "LegalQuAD": 0.5482,
+        "FinanceBench": 0.8705,
+        "FinQA": 0.77,
+        "WikiSQL": 0.871,
+        "HumanEval": 0.9962,
+        "MBPP": 0.9173,
+        "ChatDoctor": 0.804,
+        "_RTEB_MEAN": 0.8207
+      },
+      "nibble4b_256d": {
+        "AILAStatutes": 0.7791,
+        "LegalQuAD": 0.4709,
+        "FinanceBench": 0.8085,
+        "FinQA": 0.7419,
+        "WikiSQL": 0.8327,
+        "HumanEval": 0.9868,
+        "MBPP": 0.9128,
+        "ChatDoctor": 0.7818,
+        "_RTEB_MEAN": 0.7893
+      },
+      "clause6x128d_4b_hybrid": {
+        "AILAStatutes": 0.7676,
+        "LegalQuAD": 0.5798,
+        "FinanceBench": 0.7999,
+        "FinQA": 0.7905,
+        "WikiSQL": 0.8231,
+        "HumanEval": 0.9863,
+        "MBPP": 0.914,
+        "ChatDoctor": 0.7756,
+        "_RTEB_MEAN": 0.8046
+      }
+    }
+  },
+  "runtime_seconds": 680.0
+}

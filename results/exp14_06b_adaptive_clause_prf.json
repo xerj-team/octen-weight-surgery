@@ -1,0 +1,175 @@
+{
+  "gpu": "Tesla T4",
+  "configs": {
+    "uniform_r32_a2.5": {
+      "full_1024d": {
+        "AILAStatutes": 0.8135,
+        "LegalQuAD": 0.5322,
+        "FinanceBench": 0.8664,
+        "FinQA": 0.761,
+        "WikiSQL": 0.9653,
+        "HumanEval": 0.9942,
+        "MBPP": 0.9201,
+        "ChatDoctor": 0.7579,
+        "_RTEB_MEAN": 0.8263
+      },
+      "nibble4b_256d": {
+        "AILAStatutes": 0.7823,
+        "LegalQuAD": 0.4619,
+        "FinanceBench": 0.8271,
+        "FinQA": 0.7179,
+        "WikiSQL": 0.9591,
+        "HumanEval": 0.9888,
+        "MBPP": 0.9024,
+        "ChatDoctor": 0.7275,
+        "_RTEB_MEAN": 0.7959
+      }
+    },
+    "uniform_r16_a2.8": {
+      "full_1024d": {
+        "AILAStatutes": 0.8025,
+        "LegalQuAD": 0.5313,
+        "FinanceBench": 0.8774,
+        "FinQA": 0.7542,
+        "WikiSQL": 0.96,
+        "HumanEval": 0.9942,
+        "MBPP": 0.9303,
+        "ChatDoctor": 0.7506,
+        "_RTEB_MEAN": 0.8251
+      },
+      "nibble4b_256d": {
+        "AILAStatutes": 0.7559,
+        "LegalQuAD": 0.4679,
+        "FinanceBench": 0.831,
+        "FinQA": 0.7156,
+        "WikiSQL": 0.9525,
+        "HumanEval": 0.9931,
+        "MBPP": 0.9045,
+        "ChatDoctor": 0.7224,
+        "_RTEB_MEAN": 0.7929
+      }
+    },
+    "adapt_r32_1.2_2.0_3.2": {
+      "full_1024d": {
+        "AILAStatutes": 0.8452,
+        "LegalQuAD": 0.5208,
+        "FinanceBench": 0.843,
+        "FinQA": 0.7457,
+        "WikiSQL": 0.9448,
+        "HumanEval": 0.9926,
+        "MBPP": 0.9137,
+        "ChatDoctor": 0.7344,
+        "_RTEB_MEAN": 0.8175
+      },
+      "nibble4b_256d": {
+        "AILAStatutes": 0.8247,
+        "LegalQuAD": 0.4408,
+        "FinanceBench": 0.8086,
+        "FinQA": 0.7018,
+        "WikiSQL": 0.9359,
+        "HumanEval": 0.9768,
+        "MBPP": 0.9054,
+        "ChatDoctor": 0.7181,
+        "_RTEB_MEAN": 0.789
+      }
+    },
+    "adapt_r16_1.0_2.2_3.5": {
+      "full_1024d": {
+        "AILAStatutes": 0.8386,
+        "LegalQuAD": 0.5114,
+        "FinanceBench": 0.8389,
+        "FinQA": 0.7378,
+        "WikiSQL": 0.9432,
+        "HumanEval": 0.9917,
+        "MBPP": 0.9102,
+        "ChatDoctor": 0.7356,
+        "_RTEB_MEAN": 0.8134
+      },
+      "nibble4b_256d": {
+        "AILAStatutes": 0.8107,
+        "LegalQuAD": 0.4334,
+        "FinanceBench": 0.8014,
+        "FinQA": 0.6858,
+        "WikiSQL": 0.9238,
+        "HumanEval": 0.9714,
+        "MBPP": 0.9021,
+        "ChatDoctor": 0.7057,
+        "_RTEB_MEAN": 0.7793
+      }
+    },
+    "adapt_r32_1.8_2.5_3.4": {
+      "full_1024d": {
+        "AILAStatutes": 0.8332,
+        "LegalQuAD": 0.5181,
+        "FinanceBench": 0.8582,
+        "FinQA": 0.7618,
+        "WikiSQL": 0.9516,
+        "HumanEval": 0.9951,
+        "MBPP": 0.9278,
+        "ChatDoctor": 0.7533,
+        "_RTEB_MEAN": 0.8249
+      },
+      "nibble4b_256d": {
+        "AILAStatutes": 0.7893,
+        "LegalQuAD": 0.4557,
+        "FinanceBench": 0.8259,
+        "FinQA": 0.7065,
+        "WikiSQL": 0.9541,
+        "HumanEval": 0.9786,
+        "MBPP": 0.9091,
+        "ChatDoctor": 0.7223,
+        "_RTEB_MEAN": 0.7927
+      }
+    }
+  },
+  "best_with_clause_and_prf": {
+    "config": "uniform_r32_a2.5",
+    "eval": {
+      "full_1024d": {
+        "AILAStatutes": 0.8135,
+        "LegalQuAD": 0.5322,
+        "FinanceBench": 0.8664,
+        "FinQA": 0.761,
+        "WikiSQL": 0.9653,
+        "HumanEval": 0.9942,
+        "MBPP": 0.9201,
+        "ChatDoctor": 0.7579,
+        "_RTEB_MEAN": 0.8263
+      },
+      "nibble4b_256d": {
+        "AILAStatutes": 0.7823,
+        "LegalQuAD": 0.4619,
+        "FinanceBench": 0.8271,
+        "FinQA": 0.7179,
+        "WikiSQL": 0.9591,
+        "HumanEval": 0.9888,
+        "MBPP": 0.9024,
+        "ChatDoctor": 0.7275,
+        "_RTEB_MEAN": 0.7959
+      },
+      "clause6x128d_4b_hybrid": {
+        "AILAStatutes": 0.7396,
+        "LegalQuAD": 0.5677,
+        "FinanceBench": 0.8346,
+        "FinQA": 0.7764,
+        "WikiSQL": 0.9473,
+        "HumanEval": 0.9877,
+        "MBPP": 0.9056,
+        "ChatDoctor": 0.7124,
+        "_RTEB_MEAN": 0.8089
+      },
+      "step2_clause_prf_4b": {
+        "AILAStatutes": 0.7233,
+        "LegalQuAD": 0.586,
+        "FinanceBench": 0.815,
+        "FinQA": 0.7689,
+        "WikiSQL": 0.9435,
+        "HumanEval": 0.9838,
+        "MBPP": 0.9079,
+        "ChatDoctor": 0.6945,
+        "_RTEB_MEAN": 0.8029
+      }
+    }
+  },
+  "runtime_seconds": 922.6
+}
