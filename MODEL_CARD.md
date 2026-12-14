@@ -19,9 +19,9 @@ base_model:
 pipeline_tag: feature-extraction
 ---
 
-# Octen Weight Surgery (`0.6B`, `svd32_alpha_2.50`)
+# Octen Weight Surgery on Qwen3-Backed Embeddings (`0.6B`, `svd32_alpha_2.50`)
 
-**Zero-training spectral weight surgery on `Octen/Octen-Embedding-0.6B` by [model.surgery](https://model.surgery) + [XERJ](https://xerj.org) that gains `+3.28` NDCG@10 points across all 15 public RTEB benchmarks (`0.7202 → 0.7530`) — outperforming `Qwen3-Embedding-8B` (`0.7310`) at 13× fewer parameters.**
+**Zero-training spectral weight surgery on `Octen/Octen-Embedding-0.6B` (Qwen3-Embedding-0.6B backbone) by model.surgery + [XERJ](https://xerj.org) that gains `+3.28` NDCG@10 points across all 15 public RTEB benchmarks (`0.7202 → 0.7530`) — outperforming `Qwen3-Embedding-8B` (`0.7310`) at 13× fewer parameters.**
 
 Built via **Denoised Low-Rank Task-Vector Extrapolation**:
 

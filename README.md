@@ -1,8 +1,8 @@
-# Octen Weight Surgery
+# Octen Weight Surgery: +3.28 Points on Qwen3-Backed Octen Embeddings
 
-**Zero-training spectral weight surgery on `Octen-Embedding-0.6B` and `Octen-Embedding-4B` — `+3.28` NDCG@10 across all 15 official public RTEB benchmarks in 12 seconds.**
+**Zero-training spectral weight surgery on `Octen-Embedding-0.6B` (Qwen3-Embedding-0.6B backbone) and `Octen-Embedding-4B` (Qwen3-Embedding-4B backbone) — `+3.28` NDCG@10 across all 15 official public RTEB benchmarks in 12 seconds.**
 
-*Joint research release by **[model.surgery](https://model.surgery) + [XERJ](https://xerj.org)**. [model.surgery](https://model.surgery) recently joined XERJ to bring direct weight forensics, spectral editing, and surgical model compression into XERJ's local-first search research.*
+*Joint research release by **model.surgery + [XERJ](https://xerj.org)**. model.surgery recently joined XERJ to bring direct weight forensics, spectral editing, and surgical model compression into XERJ's local-first search research.*
 
 ---
 
